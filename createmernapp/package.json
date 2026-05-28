@@ -1,0 +1,32 @@
+{
+  "name": "create-new-mern",
+  "version": "1.0.5",
+  "description": "A production-ready MERN stack CLI scaffolding tool.",
+  "main": "bin/index.js",
+  "bin": {
+    "create-new-mern": "bin/index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mern",
+    "cli",
+    "scaffold",
+    "react",
+    "express",
+    "mongodb",
+    "vite",
+    "tailwindcss"
+  ],
+  "author": "Soumya",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "fs-extra": "^11.3.5",
+    "inquirer": "^9.3.7",
+    "ora": "^6.1.2"
+  }
+}
