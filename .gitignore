@@ -37,4 +37,5 @@ out/
 scratch/
 test*/
 test/
-sample_mern_app/
+sample_mern_app/client/node_modules
+sample_mern_app/server/node_modules
